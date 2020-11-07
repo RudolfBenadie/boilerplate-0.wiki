@@ -46,3 +46,7 @@ npm install --save  reactstrap
 npm i --save @fortawesome/fontawesome-free
 
 npm i --save @fortawesome/fontawesome-svg-core
+
+npm i --save @fortawesome/free-brands-svg-icons
+
+
