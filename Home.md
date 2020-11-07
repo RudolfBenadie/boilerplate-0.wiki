@@ -51,4 +51,6 @@ npm i --save @fortawesome/free-brands-svg-icons
 
 npm i --save @fortawesome/free-solid-svg-icons
 
+npm install --save @fortawesome/react-fontawesome
+
 
