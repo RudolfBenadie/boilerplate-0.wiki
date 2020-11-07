@@ -42,3 +42,7 @@ npm install node-sass@4.14.1
 npm install --save  bootstrap
 
 npm install --save  reactstrap
+
+npm i --save @fortawesome/fontawesome-free
+
+npm i --save @fortawesome/fontawesome-svg-core
